@@ -12,6 +12,7 @@ Samen hebben we taken verdeeld om te bepalen wie verantwoordelijk is voor welk o
 
 Ik heb een filtersysteem gebouwen 
 
+```html
 <main>
   <section>
 
@@ -45,5 +46,80 @@ Ik heb een filtersysteem gebouwen
   </section>
 </main>
 
+```
+
+#### `CSS`
 #### `SCRIPT`
 
+```js
+<script>
+  let currentVideoIndex = 0;
+
+  const videos = [
+    "https://www.youtube.com/embed/yr-rRMElLFg?si=CkdyjnxpUFMqM7se",
+    "https://www.youtube.com/embed/KaX4moO99mA?si=-Ga2yVRDq6corNkW",
+  ];
+
+   const videoInfo = [
+    {
+      title: "Onderzoeken en begrijpen",
+      content: `
+          De wereld wordt steeds complexer en het maken van tekeningen kan helpen
+        bij het begrijpen en overbrengen van ideeën. Visual thinking wordt in
+        het bedrijfsleven steeds meer toegepast maar voor de praktijk van het
+        hoger onderwijs vormt het nog een uitdaging. Het is nog niet zo gewoon
+        om als docent (live) te tekenen tijdens het geven van de les of om als
+        student visuele aantekeningen te maken (sketchnotes). <br />
+        <br />
+        En dit terwijl het aantoonbaar gunstig is om studenten zelf te laten tekenen.
+        Zo kunnen ze zich beter concentreren en worden er meerdere zintuigen tegelijk
+        geprikkeld. Naast het verhogen van de participatie wordt het ook voor de
+        docent een stuk inzichtelijker wie er actief meedoet aan de les en wat er
+        van de stof begrepen wordt. De docent kan de sketchnotes tijdens of na de
+        les bekijken en daar weer vragen over stellen. <br />
+        <br />
+        Waar je bij geschreven tekst gemakkelijk een hele zin of woord kunt overschrijven
+        zonder daadwerkelijk te begrijpen waar het over gaat, is dat bij het maken
+        van visuele aantekeningen veel moeilijker. Andersom hoef je de taal niet
+        volledig meester te zijn om toch aan te tonen dat je een bepaalde term wel
+        begrijpt. In de kennisclip wordt uitgelegd hoe visual thinking studenten
+        de lesstof beter laat begrijpen en hoe de werkvormen op het platform hierbij
+        kunnen helpen.
+      `,
+    },
+       {
+      title: "Organiseren en plannen",
+      content: `
+        Een belangrijk onderdeel van studeren is het plannen en organiseren van
+        je studie. Veel studenten zeggen dat ze ‘beter hadden moeten plannen’
+        als ze een vak of project niet halen. Er zijn talloze digitale tools en
+        agenda’s te vinden waarmee studenten een planning kunnen maken maar het
+        maken van een ‘analoge’ planning (iets wat zoveel betekent als met pen
+        en papier) helpt het best bij het onthouden van de informatie. <br />
+         <br />
+        Er zitten namelijk een heleboel ‘visuele aanwijzingen’ in deze handeling: zoals de
+        vormen van de letters, het tactiele gevoel van pen en papier, de
+        plaatsing van jouw woorden op het papier en details, zoals gevouwen
+        hoekjes en de kleur van de inkt.Je brein absorbeert als het ware al deze informatie die later als een
+        trigger fungeert: je kan de informatie exacter terughalen uit je
+        geheugen. In de kennisclip wordt uitgelegd hoe visual thinking studenten
+        kan helpen te organiseren en plannen en hoe de werkvormen op het
+        platform hierop aansluiten.
+      `,
+    },
+
+  function playPrevious() {
+    if (currentVideoIndex > 0) {
+      currentVideoIndex -= 1;
+    }
+  }
+
+  function playNext() {
+    if (currentVideoIndex < videos.length - 1) {
+      currentVideoIndex += 1;
+    }
+  }
+
+</script>
+
+```
