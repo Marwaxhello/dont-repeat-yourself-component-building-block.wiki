@@ -48,7 +48,48 @@ Ik heb een filtersysteem gebouwen
 
 ```
 
-#### `CSS`
+#### `STYLES`
+
+```css
+
+<style>
+  :root {
+    /* Visual Thinking: Primary Colors: Zie kleuren styleguide of eventueel Figma designs voor gebruik! */
+
+    --vtDarkBlue: #090940;
+    --vtLightBlue: #67c5d1;
+    --vtYellow: #feb51e;
+    --vtRed: #f96c4f;
+    --vtWhite: #ffffff;
+
+
+```
+```css
+  /* Iframe styling */
+
+  .video-iframe {
+    margin-bottom: 2em;
+    margin-top: 4em;
+    width: 560px;
+    height: 315px;
+  }
+
+  aside {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  @media only screen and (max-width: 480px) {
+  /* Adjust styles for screens smaller than 480px (typical mobile sizes, including iPhone 13) */
+  .video-iframe {
+    margin-bottom: 0.5em;
+    margin-top: 1em;
+    width: 250px;
+    height: 141px;
+  }
+```
+
 #### `SCRIPT`
 
 ```js
@@ -123,3 +164,4 @@ Ik heb een filtersysteem gebouwen
 </script>
 
 ```
+anable tag
